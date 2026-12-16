@@ -1,4 +1,12 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/portada", "destination": "/", "permanent": false },
+    { "source": "/en", "destination": "/", "permanent": false },
+    { "source": "/sin-categoria/garantizan-calidad-aterias-inversores", "destination": "/", "permanent": false },
+    { "source": "/solicitud-online", "destination": "/", "permanent": false },
+    { "source": "/blog", "destination": "/", "permanent": false },
+    { "source": "/ofertas", "destination": "/", "permanent": false }
+  ]
 }
